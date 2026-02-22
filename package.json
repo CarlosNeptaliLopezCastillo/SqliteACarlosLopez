@@ -1,0 +1,27 @@
+{
+  "name": "sistema-de-datos-uci",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0-beta.11",
+    "@tauri-apps/plugin-shell": "^2.0.0-beta.7",
+    "svelte": "^4.2.19",
+    "svelte-routing": "^2.13.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^3.1.1",
+    "@tauri-apps/cli": "^2.0.0-beta.21",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "svelte-preprocess": "^5.1.4",
+    "vite": "^5.4.8"
+  }
+}

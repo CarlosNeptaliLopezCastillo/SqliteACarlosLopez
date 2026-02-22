@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the UCI data system */
+
+/* Apply consistent styling to inputs */
+input, select, textarea {
+  @apply rounded-md border-gray-300 shadow-sm focus:border-misp-green focus:ring focus:ring-misp-green focus:ring-opacity-50;
+}
+
+/* Button styles using Ecuadorian/MSP colors */
+.btn-primary {
+  @apply bg-misp-green text-white hover:bg-green-700 focus:ring focus:ring-misp-green focus:ring-opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-ecuador-blue text-white hover:bg-blue-700 focus:ring focus:ring-ecuador-blue focus:ring-opacity-50;
+}
+
+.btn-danger {
+  @apply bg-misp-red text-white hover:bg-red-700 focus:ring focus:ring-misp-red focus:ring-opacity-50;
+}
+
+.btn-warning {
+  @apply bg-ecuador-yellow text-gray-800 hover:bg-yellow-500 focus:ring focus:ring-ecuador-yellow focus:ring-opacity-50;
+}
+
+/* Table styles */
+.table-container {
+  @apply bg-white rounded-lg shadow overflow-hidden;
+}
+
+.table-header {
+  @apply bg-misp-blue text-white px-4 py-3 text-left text-sm font-medium uppercase tracking-wider;
+}
+
+.table-row:nth-child(even) {
+  @apply bg-gray-50;
+}
+
+.table-row:hover {
+  @apply bg-ecuador-yellow bg-opacity-20;
+}
+
+.table-cell {
+  @apply px-4 py-3 text-sm text-gray-700;
+}
+
+/* Form container */
+.form-container {
+  @apply bg-white rounded-lg shadow-md p-6 mb-6;
+}
+
+/* Navigation */
+.nav-item {
+  @apply flex items-center px-4 py-2 text-sm font-medium rounded-md transition-colors duration-200;
+}
+
+.nav-item.active {
+  @apply bg-misp-green text-white;
+}
+
+.nav-item:hover:not(.active) {
+  @apply bg-ecuador-yellow bg-opacity-30;
+}
+
+/* Loading spinner */
+.spinner {
+  border-top-color: #0B389F; /* ecuador-blue */
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Accessibility improvements */
+.focus-outline:focus {
+  @apply outline-none ring-2 ring-misp-green ring-opacity-50;
+}
+
+/* Print styles */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
